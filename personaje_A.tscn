@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://cp5kpl26y2gar"]
+
+[ext_resource type="Texture2D" uid="uid://w8vjiwte7sxu" path="res://assets/plyr/chest_1.png" id="1_k0p3f"]
+[ext_resource type="Script" path="res://personaje_a.gd" id="1_sawwx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u8il4"]
+size = Vector2(14, 13)
+
+[node name="jugador" type="CharacterBody2D"]
+script = ExtResource("1_sawwx")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_k0p3f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_u8il4")
